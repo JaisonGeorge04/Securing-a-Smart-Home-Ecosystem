@@ -87,6 +87,6 @@ Smart-Home-Security-Hub/
 
 This project is developed for educational and demonstration purposes. Threats and attacks are simulated within the application and do not perform real-world cyberattacks. Client-side authentication and browser storage are not suitable for production security systems.
 
-## 🎓 Project Purpose
+## 🎓 Project Purpose 
 
 This project demonstrates fundamental cybersecurity concepts, smart device security, threat awareness, basic security controls, and web development skills through an interactive simulation.
